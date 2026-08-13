@@ -1,9 +1,7 @@
 # tessera-st-site
 
-Public GitHub Pages leaf.
+This repository is a redirect. The live paper leaf is:
 
-Live URL (after the first green Pages workflow): https://peterponyu.github.io/tessera-st-site/
+https://peterponyu.github.io/tessera-st/
 
-Independent leaf. Does not publish the private tessera-st workbench or submission-capsules.
-
-This repository is the Pages origin only. It does not publish a private workbench.
+Do not treat this as a competing Pages origin.
