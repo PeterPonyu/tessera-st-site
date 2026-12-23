@@ -1,0 +1,11 @@
+/* The look of the Tessera-ST page for the two short pages of this address. */
+@font-face{font-family:"Tabula";src:url(tabula-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(alegreya-sans-400.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--page:#fff;--ink:#10163a;--gold:#f5b726;--gap:clamp(18px,3.6vw,60px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--page:#0a1030;--ink:#f3f5fc}}
+:root[data-theme=dark]{color-scheme:dark;--page:#0a1030;--ink:#f3f5fc}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:400 1.25rem/1.42 "Alegreya Sans",Candara,system-ui,sans-serif;font-variant-numeric:lining-nums}
+h1,.name{font-family:"Tabula",Optima,"Palatino Linotype",serif;font-weight:400}h1{font-size:clamp(2.35rem,1.5rem + 2.1vw,3.3rem);line-height:1.06;margin:0}p{margin:0}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:.16em}a:hover{background:var(--gold);color:#10163a}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.top{display:flex;align-items:center;padding:6px var(--gap)}.top a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.top a:hover{background:none;color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px}.name{font-size:1.6rem;line-height:1;gap:10px}.name svg{width:26px;height:26px}
+.short{min-height:calc(100vh - 80px);display:flex;flex-direction:column;justify-content:center;gap:12px;padding:10px var(--gap) 12vh}.short svg{width:min(100%,46rem);height:auto;margin-bottom:12px}

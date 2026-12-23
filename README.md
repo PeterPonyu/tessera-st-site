@@ -1,7 +1,3 @@
 # tessera-st-site
 
-This repository is a redirect. The live paper leaf is:
-
-https://peterponyu.github.io/tessera-st/
-
-Do not treat this as a competing Pages origin.
+An older address of the Tessera-ST page. `docs/` holds a small page that forwards to https://peterponyu.github.io/tessera-st/, and a 404 page. The code of Tessera-ST is at https://github.com/PeterPonyu/tessera-st.
