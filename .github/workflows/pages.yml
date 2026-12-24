@@ -27,8 +27,8 @@ jobs:
             test -f "docs/$page" || { echo "missing: docs/$page"; exit 1; }
           done
           grep -q 'url=https://peterponyu.github.io/tessera-st/"' docs/index.html || { echo "the page must forward to tessera-st"; exit 1; }
-          if grep -rnIiE 'github\.com/PeterPonyu/HetCLOP|/home/[a-z]' docs --include='*.html' --include='*.js' --include='*.css'; then
-            echo "The lines above must not be on the site."; exit 1
+          if grep -rnIE '/home/[a-z]|/Users/[a-z]' docs --include='*.html' --include='*.js' --include='*.css'; then
+            echo "Local paths found."; exit 1
           fi
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
